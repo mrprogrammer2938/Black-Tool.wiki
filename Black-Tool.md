@@ -4,7 +4,7 @@ Black-Tool
 -->
 <center>
 <a title="Black-Tool Logo" href="https://github.com/mrprogrammer2938/Black-Tool" target="_blank">
-  <img src="https://github.com/mrprogrammer2938/Black-Tool/blob/master/Scr/Black-Tool-Scr%20(2).jpeg" width="350" alt="Black-Tool logo">
+  <img src="https://github.com/mrprogrammer2938/Black-Tool/blob/master/Scr/Black-Tool-Logo.jpeg" width="350" alt="Black-Tool logo">
 </a>
 </center><br>
 <hr>
