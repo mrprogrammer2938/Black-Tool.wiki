@@ -1,6 +1,6 @@
-# [Black-Tool](https://github.com/mrprogrammer2938)
+# <center> <a href="https://github.com/mrprogrammer2938/Black-Tool"><p title="Black-Tool" style="color: green;"> Black-Tool </p></a></center><br>
 <!--
-Black-Tool
+Black-Tool 3.0.0
 -->
 <center>
 <a title="Black-Tool Logo" href="https://github.com/mrprogrammer2938/Black-Tool" target="_blank">
@@ -12,6 +12,8 @@ Black-Tool
 ```Black-Tool 3.0.0```
 
 Install the tools and start hacking Attacking !
+
+Black-Tool ابزار 
 ```
  ███████████  ████                     █████         ███████████                   ████ 
 ░░███░░░░░███░░███                    ░░███         ░█░░░███░░░█                  ░░███ 
@@ -118,6 +120,7 @@ Black-Tool Usage:
                   --clone + Repositories
                   --version Black-Tool version
                   --help + Black-Tool Help
+                  --banner | Show Black-Tool Banner
 ```
 
 ### Update...
@@ -142,11 +145,8 @@ cd Update
 [Read](https://github.com/mrprogrammer2938/Black-Tool-Read)...
 
 <!---
-Black-Tool v2.6.5
+Black-Tool v3.0.0
 --->
-<br>
-
-###### [Black-Tool](https://github.com/Black-Tool/Black-Tool) v3.0.0 Coming Soon ＼（〇_ｏ）／
 <br>
 
 ###### [Black-Tool](https://github.com/mrprogrammer2938/Black-Tool-Windows) For Windows
